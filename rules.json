@@ -1,0 +1,24 @@
+{
+    "files": [
+        "/var/log/auth.log",
+        "/var/log/syslog",
+        "/var/log/nginx/access.log"
+    ],
+    "patterns": [
+        {
+            "name": "SSH Hata",
+            "regex": "sshd.*Failed password",
+            "severity": "HIGH"
+        },
+        {
+            "name": "Genel Hata",
+            "regex": "error",
+            "severity": "MEDIUM"
+        },
+        {
+            "name": "UFW Block",
+            "regex": "UFW BLOCK",
+            "severity": "LOW"
+        }
+    ]
+}
